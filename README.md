@@ -1,6 +1,6 @@
 # My Blog - Full Stack
 
-This is the full-stack repository for my personal blog, containing both the frontend and backend of the application. It is a responsive and user-friendly web app that allows users to read blog posts, interact with content, and authenticate using Firebase.
+This is the repository for my full-stack blog, containing both the frontend and backend of the application. It is a responsive and user-friendly web app that allows users to read blog posts, interact with content, and authenticate using Firebase.
 
 ## Features
 - **User Authentication**: Sign up, log in, and manage user profiles using Firebase Authentication.
